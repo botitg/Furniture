@@ -1,0 +1,75 @@
+.intro {
+    padding: 180px 0 520px 0;
+    margin-top: 0;
+    background-image: url('../../img/home/intro-bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 58px;
+        text-align: center;
+        align-items: flex-start;
+        &__title {
+            font-size: 64px;
+            font-weight: 600;
+            width: 60%;
+            margin: 0 auto;
+            color: $white;
+            position: relative;
+            .img {
+                width: 289px;
+                height: 11px;
+                position: absolute;
+                bottom: 40px;
+                left: 110px;
+                @media (max-width: 991px) {
+                    left: 10px;
+                }
+                img {
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+        }
+        &__btn {
+            margin-top: 40px;
+            padding: 20px 20px;
+            margin: 0 auto;
+            background-color: $orange;
+            color: $white;
+            font-size: 18px;
+            border: 1px solid $orange;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            &:hover {
+                background-color: transparent;
+                color: $orange;
+                border: 1px solid $orange;
+            }
+        }
+        .frame {
+            position: absolute;
+            width: 24px;
+            height: 24px;
+        }
+        .first {
+            left: 145px;
+            bottom: 20px;
+        }
+        .sec {
+            left: 530px;
+            bottom: -20px;
+        }
+        .third {
+            right: 607px;
+            bottom: -60px;
+        }
+        .four {
+            right: 130px;
+            bottom: -61px;
+        }
+    }
+}

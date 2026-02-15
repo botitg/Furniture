@@ -1,0 +1,35 @@
+.footer{
+    padding: 300px 0 120px 0;
+    background-color: #29795A;
+    &__nav{
+        &__list{
+            display: flex;
+            gap: 30px;
+            justify-content: space-between;
+            .item{
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                &__title{
+                    font-size: 18px;
+                    font-weight: 600;
+                    color: $white;
+                    margin-bottom: 12px;
+                }
+                &__link{
+                    font-size: 16px;
+                    color: #EEEFF4;
+                    transition: all 0.3s ease;
+                    &:hover{
+                        color: $orange;
+                    }
+                }
+                &__wrap{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12px;  
+                }
+            }
+        }
+    }
+}
